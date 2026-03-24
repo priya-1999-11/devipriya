@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-gold: #D4AF37;       /* Metallic luxury gold */
+  --color-brand-gold-light: #F3E5AB; /* Vanilla / light gold */
+  --color-brand-dark: #0a0a0a;       /* Deep obsidian black */
+  --color-brand-darker: #050505;     /* Purest black for contrast */
+  --color-brand-gray: #1f1f1f;       /* Soft luxury charcoal */
+  
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-serif: 'Bodoni Moda', 'Playfair Display', Georgia, serif;
+}
+
+body {
+  background-color: var(--color-brand-dark);
+  color: #ffffff;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-serif);
+  font-weight: 300;
+  letter-spacing: 0.025em;
+}
+
+/* Custom Utilities */
+.text-glow {
+  text-shadow: 0 0 20px rgba(197, 168, 128, 0.5);
+}
+
+.glass-panel {
+  background-color: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
